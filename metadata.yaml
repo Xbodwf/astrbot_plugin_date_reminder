@@ -3,5 +3,5 @@ display_name: 日期提醒
 desc: 在指定日期范围向群聊发送事件提醒，支持多事件并行提醒
 help: 配置提醒事项和群聊列表后，每天定时发送提醒消息
 version: v1.0.0
-author: your_name
-repo: https://github.com/your_name/astrbot_plugin_date_reminder
+author: Xbodwf
+repo: https://github.com/Xbodwf/astrbot_plugin_date_reminder
