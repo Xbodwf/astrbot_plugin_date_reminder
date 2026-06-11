@@ -105,7 +105,7 @@ class DateReminderPlugin(Star):
         if not today_messages:
             return "今日暂无提醒事项"
 
-        message_text = "今日行程\n" + "\n".join("+" + m for m in today_messages)
+        message_text = "今日行程\n" + "\n".join(today_messages)
 
         if test_mode:
             groups_info = "、".join(str(g) for g in groups)
