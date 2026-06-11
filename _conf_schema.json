@@ -1,0 +1,20 @@
+{
+    "remind_time": {
+        "description": "每日提醒发送时间",
+        "type": "string",
+        "hint": "24小时制，格式 HH:MM，例如 08:00",
+        "default": "08:00"
+    },
+    "group_ids": {
+        "description": "目标群聊列表",
+        "type": "list",
+        "hint": "需要发送提醒的群号，留空则不发送",
+        "default": []
+    },
+    "reminders": {
+        "description": "提醒事项（JSON格式）",
+        "type": "text",
+        "hint": "格式：[\n  {\"name\": \"事件名\", \"start\": \"M.D\", \"end\": \"M.D\"},\n  {\"name\": \"中考\", \"start\": \"6.12\", \"end\": \"6.14\"}\n]",
+        "default": "[]"
+    }
+}
